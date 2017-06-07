@@ -1,3 +1,5 @@
+## Chap 2. 
+
 **パーセプトロン（perceptron）**
 
 * ニューラルネットワーク（ディープラーニング）の起源となるアルゴリズム
@@ -6,6 +8,9 @@
 **多層パーセプトロン（multi-layered perceptron）**
 
 * 層を複数重ねたパーセプトロン
+
+
+## Chap 3.
 
 **活性化関数（activation function）**
 
