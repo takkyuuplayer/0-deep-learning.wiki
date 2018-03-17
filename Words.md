@@ -140,3 +140,9 @@ graph）**
 
 **勾配確認(gradient check)**
 * 数値微分と backward propagation による勾配計算の結果が一致することの確認
+
+# Chap 6. 学習に関するテクニック
+
+**学習係数の減衰（learning rate decay）**
+* 最初は大きく、次第に小さく学習する方法　
+
